@@ -789,7 +789,9 @@ static int assign_global(char *var, char *value)
     value = xstrdup(value);
     *v = new_str_val(escape_str(value, 0));
     xfree(value);
+    setlocale(LC_NUMERIC, "C"); // -v and prog arg assignments use C locale
     check_numeric_string(v);
+    setlocale(LC_NUMERIC, "");  // back to user's locale
     return 1;
   }
   return 0;
