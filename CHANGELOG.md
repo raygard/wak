@@ -3,6 +3,7 @@
 
 ## 2026-12-20
 - Update CHANGELOG.md (this file)
+- Update README.md
 - Update toybox awk.c and onefile wak.c for i18n decimal separator fix
 
 ## 2026-12-19

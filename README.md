@@ -11,6 +11,8 @@ It is mostly compatible with POSIX awk, Busybox awk, mawk, and Brian Kernighan's
 
 This repo contains the modular version of the source, the one-file "monolithic" version of the source, and the "toybox" version of the source (intended for use with Rob Landley's toybox project).
 
+NOTE: The source in toybox/awk.c does work with Landley's toybox project, but the version currently in that project is out of date. If you want awk in toybox, please use the version in toybox/awk.c here. And be aware that Rob has moved the project to codeberg. The version of toybox in github.com/landley/toybox is frequently behind the latest version in codeberg.org/landley/toybox.
+
 The code is C99, but one feature, anonymous unions, used in the `struct zvalue` type, is not in C99. It is supported in C99 mode in both gcc and clang. Compiling with `gcc -pedantic` will generate warnings. If this is an issue for anyone, please let me know and I will modify the code to avoid it. It can be avoided easily but will clutter the code a little.
 
 #### Acknowledgement
