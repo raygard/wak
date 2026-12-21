@@ -1,6 +1,19 @@
 # Changelog
 
 
+## 2026-12-20
+- Update CHANGELOG.md (this file)
+- Update toybox awk.c and onefile wak.c for i18n decimal separator fix
+
+## 2026-12-19
+- Fix i18n behavior for numbers - use comma not period as decimal separator for appropriate locales
+
+## 2026-10-24
+- Install wak binary as mode 755 not 775 in Makefile
+
+## 2026-04-10
+- Update README.md
+
 ## 2026-04-09
 - Speed up field splitting for default case (FS==" "). About twice as fast again.
 - Compile RS regex only when RS changes, not on every record read. Reads files more than twice as fast as before.

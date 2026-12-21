@@ -3454,7 +3454,9 @@ static int assign_global(char *var, char *value)
     value = xstrdup(value);
     *v = new_str_val(escape_str(value, 0));
     xfree(value);
+    setlocale(LC_NUMERIC, "C"); // -v and prog arg assignments use C locale
     check_numeric_string(v);
+    setlocale(LC_NUMERIC, "");  // back to user's locale
     return 1;
   }
   return 0;
@@ -4762,9 +4764,10 @@ static int awk(char *sepstring, char *progstring, struct arg_list *prog_args,
   struct scanner_state ss = {0};
   TT.scs = &ss;
 
-  setlocale(LC_NUMERIC, "");
   progfiles_init(progstring, prog_args);
+  setlocale(LC_NUMERIC, "C"); // Compile-time numbers are always in C locale
   compile();
+  setlocale(LC_NUMERIC, "");  // Runtime numbers are usually user's locale
 
   if (TT.cgl.compile_error_count)
     error_exit("%d syntax error(s)", TT.cgl.compile_error_count);
