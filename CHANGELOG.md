@@ -2,6 +2,7 @@
 
 
 ## 2026-12-22
+- Fix case where comma as decimal point being handled wrong if first character of number
 - Update version in main.c to 26.12 20261222
 
 ## 2026-12-20
