@@ -4744,7 +4744,7 @@ static void run(int optind, int argc, char **argv, char *sepstring,
 ////////////////////
 
 #ifndef FOR_TOYBOX
-char *version = "26.04 20260409";
+char *version = "26.12 20261222";
 
 #endif  // FOR_TOYBOX
 static void progfiles_init(char *progstring, struct arg_list *prog_args)

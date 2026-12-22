@@ -1,6 +1,9 @@
 # Changelog
 
 
+## 2026-12-22
+- Update version in main.c to 26.12 20261222
+
 ## 2026-12-20
 - Update CHANGELOG.md (this file)
 - Update README.md
